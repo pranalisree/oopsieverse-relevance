@@ -1,0 +1,10 @@
+# Group grp_rob_frg: robot=1.0 drawer=0.0 fridge=1.0
+task: close_drawer
+penalty_weight: 10.0
+default_relevance: 0.0
+damage_mode: sum
+relevance:
+  robot: 1.0
+  ref:drawer: 0.0
+  fridgebottomfreezer_left_group_1: 1.0
+  fridgebottomfreezer_housing_left_group_1: 1.0
