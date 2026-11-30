@@ -18,6 +18,7 @@ from robosuite.controllers import load_composite_controller_config
 
 from damagesim.utils.misc_utils import SAFE_ENV_HEALTH_THRESHOLD
 from oopsiebench.envs.registry import EnvironmentRegistry
+import relevance.tasks  # noqa: F401  (registers close_drawer_fragile)
 from relevance.fast_contacts import ContactCache, use_fast_contacts
 from relevance.weights import RelevanceConfig, damage_penalty, load_relevance_config
 

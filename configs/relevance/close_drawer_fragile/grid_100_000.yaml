@@ -1,0 +1,12 @@
+# Grid cell: Cup = 1.0, Robot = 0.0
+task: close_drawer_fragile
+penalty_weight: 10.0
+default_relevance: 0.0
+damage_mode: sum
+grid:
+  objects: [cup, robot]
+  labels: [Cup, Robot]
+  levels: [1.0, 0.0]
+relevance:
+  cup: 1.0
+  robot: 0.0
